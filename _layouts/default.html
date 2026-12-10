@@ -1,1 +1,18 @@
-<!doctype html><html lang="{{ page.lang | default: 'en' }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ page.title }} | Weekly Updates in Oncology</title><link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}"></head><body>{{ content }}</body></html>
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Oncology Weekly: oncology evidence, critical appraisals and a searchable Research Library.">
+<title>{{ page.title }} | Oncology Weekly</title>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}"></head>
+<body>
+<nav class="ow-site-nav" aria-label="Main navigation">
+<a class="ow-nav-brand" href="{{ '/' | relative_url }}">Oncology Weekly</a>
+<div class="ow-nav-links">
+<a href="{{ '/#latest-title' | relative_url }}">Latest Issue</a>
+<a class="ow-nav-library" href="{{ '/archive/' | relative_url }}">Research Library</a>
+<a href="{{ '/#previous-title' | relative_url }}">Previous Issues</a>
+<a href="{{ '/about/' | relative_url }}">About</a>
+<a class="ow-nav-subscribe" href="{{ '/#subscribe' | relative_url }}">Subscribe</a>
+</div></nav>
+{{ content }}
+</body></html>
